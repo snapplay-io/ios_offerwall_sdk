@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "s2offerwall",
-            url: "https://raw.githubusercontent.com/snapplay-io/ios_offerwall_sdk/main/sdk/s2offerwall.xcframework_v1.0.41.zip",
-            checksum: "85670fe160efc77d073a33fce5e53a598f22cafed297032cd02f732cedde1186"
+            url: "https://raw.githubusercontent.com/snapplay-io/ios_offerwall_sdk/main/sdk/s2offerwall.xcframework_v1.0.42.zip",
+            checksum: "0d745f880ca4f63c52c9560b31d76783120b0429ea70cb1010e225a9c8a0adc1"
         )
     ]
 )
